@@ -1,0 +1,10 @@
+/*Write a program to perform input and output operations.*/
+#include <stdio.h>
+
+int main() {
+    int num;
+    printf("Enter an integer: ");
+    scanf("%d", &num);
+    printf("You entered: %d\n", num);
+    return 0;
+}
